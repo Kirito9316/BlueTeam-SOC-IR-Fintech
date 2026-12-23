@@ -69,7 +69,5 @@ La organización opera en un entorno híbrido (*on-premise* y nube) con servidor
 | BT-10 | Falta de revisión post-incidente | Alto | Gestión Post-Incidente | Procedimiento formal de lecciones aprendidas | Bajo |
 
 ## Documentación incluida
-- `docs/analisis-completo.md` — Desarrollo íntegro del documento (introducción, objetivos, entorno, actores, procesos, conclusiones y glosario).
 - `assets/matriz-riesgo.png` — Captura original de la matriz de riesgos.
-- `original/Trabajo_Estancia_Profesional.docx` — Documento fuente (recomendable adjuntar también su exportación en PDF para vista previa directa en GitHub).
-```[cite: 1]
+- `Trabajo_Estancia_Profesional.pdf` — Documento fuente
