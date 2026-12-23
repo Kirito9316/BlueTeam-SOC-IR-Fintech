@@ -53,7 +53,7 @@ La organización opera en un entorno híbrido (*on-premise* y nube) con servidor
 | REQ-10 | No funcional | Registrar y auditar todas las acciones ejecutadas durante un incidente | Alta |
 
 ## Matriz de Riesgo (BT-01 a BT-10)
-![Matriz de Riesgo](assets/matriz-riesgo.jpg)
+![Matriz de Riesgo](assets/matriz-riesgo.jpeg)
 
 | ID | Riesgo (Pre-mitigación) | Nivel inicial | Área / Ubicación | Mitigación / Remediación | Nivel post-mitigación |
 | :--- | :--- | :--- | :--- | :--- | :--- |
